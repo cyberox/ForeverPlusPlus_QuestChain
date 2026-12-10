@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: Forever++ Quest Chain
+## Notes: Quest Chain modules for Forever++
+## Author: cyberox
+## Version: 0.1.0
+## Dependencies: ForeverPlusPlus
+## OptionalDeps: QuestieDB
+## IconTexture: Interface\AddOns\ForeverPlusPlus_QuestChain\Media\Icon.tga
+## AddonCompartmentFunc: ForeverPlusPlus_QuestChain_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverPlusPlus_QuestChain_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverPlusPlus_QuestChain_OnAddonCompartmentLeave
+
+Core.lua
+Data\Zones.lua
+Lib\Chains.lua
+Modules\Tooltips.lua
+Modules\ChainList.lua
+Modules\QuestLog.lua
+Modules\Breadcrumbs.lua
+Modules\Compendium.lua
